@@ -2,6 +2,8 @@
 
 This project consists in a template for a group band. It is an angular material app based on https://www.w3schools.com/bootstrap/trybs_theme_band_full.htm[The Band] bootstrap theme from https://www.w3schools.com/[w3schools].
 
+Check also this https://juaamol.github.io/angular-band-template/[Live demo].
+
 == Desktop view
 
 :imgpath: assets/images/angular-band-template
