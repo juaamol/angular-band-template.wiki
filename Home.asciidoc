@@ -18,6 +18,8 @@ image::{imgpath}/angular-band-template-footer.png[Footer, link={imgpath}/angular
 
 == Mobile view
 
-:videomobilepath: assets/videos/angular-band-template-mobile
+:imgmobilepath: assets/images/angular-band-template-mobile
 
-video::{videomobilepath}/angular-band-template-mobile.webm[width=554, options="autoplay", {videomobilepath}/angular-band-template-mobile.webm]
+image::{imgmobilepath}/ng-band-template-sidebar-mobile.png[Sidebar mobile, link={imgpath}/ng-band-template-sidebar-mobile.png]
+
+image::{imgmobilepath}/ng-band-template-mobile.png[All the app, link={imgpath}/ng-band-template-mobile.png]
